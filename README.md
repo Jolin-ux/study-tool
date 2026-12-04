@@ -1,26 +1,49 @@
 # study-tool
-Act as a technical writer for student developer portfolios.
+Beat Procrastination - Study Now
 
-Generate a complete README.md file for my open-source study app project.
+Turn your upcoming exam date and study notes into an interactive daily study plan and active-recall flashcard deck so you can stop cramming at the last minute.
 
-App Name: [Beat Procrastination - Study Now]
+Live Demo
 
-Target Subject/Topic: [General study -For students who procrastinate and study lass minute for addmath, sejarah, any subject]
+Try the App Here
 
-Key Features: [AI-powered active recall quizzes/flashcards, from pasted notes, 25-minute Pomodoro focus timer with daily study plan,XP + streak counter with progress bar]
+Problem & Solution
 
-Structure the README using this standard Markdown layout:
+The Problem: Students often procrastinate on tough subjects like AddMath, Sejarah, or Chemistry because large exam dates feel overwhelming, triggering stress and avoidance. Last-minute cramming leads to poor retention and high anxiety.
 
-# [Beat Procrastination - Study Now] with a 1-sentence tagline.
+The Solution: Beat Procrastination - Study Now breaks down any exam date into manageable daily checkpoints, pairs your study sessions with a 25-minute Pomodoro focus timer, and instantly transforms your lecture notes into interactive flashcards with Google Gemini AI.
 
-## Live Demo section containing [Try the App Here](https://Jolin-ux.github.io/README.md/).
+Key Features
 
-## Problem & Solution explaining why the tool was built.
+AI-Powered Active Recall: Instantly generate concise question-and-answer flashcards from pasted study notes or complex textbook topics using the Google Gemini API.
 
-## Key Features bulleted list.
+25-Minute Pomodoro Focus Timer: Stay accountable with a built-in focus sprint timer equipped with audio chimes and sprint completion counters.
 
-## Tech Stack list (HTML5, Tailwind CSS, Vanilla JavaScript, Gemini API, GitHub Pages).
+Anti-Cram Daily Study Plan: Input your exam date and subject to automatically calculate days remaining and receive a structured daily task checklist.
 
-## How to Run Locally quick start steps.
+Gamified XP & Streak Counter: Earn experience points (XP) and build your study streak as you master cards and complete daily checkpoints, celebrated with pastel confetti bursts.
 
-Output Instruction: Output ONLY the final README.md file content in pure Markdown text. Do not include any introductory sentences, setup text, or concluding notes.
+Offline Sample Fallback: Works instantly out-of-the-box with 5 built-in anti-procrastination sample cards even if no API key is provided.
+
+Tech Stack
+
+HTML5: Semantic, accessible markup for the single-file web application.
+
+Tailwind CSS: Modern utility-first styling with custom dark-mode creamy blue-and-pink gradients.
+
+Vanilla JavaScript: High-performance, framework-free state management and UI rendering.
+
+Gemini API (gemini-3-flash-preview): Live generative AI integration with strict JSON response schemas.
+
+GitHub Pages: Fast, reliable static hosting for instant student portfolio deployment.
+
+How to Run Locally
+
+Clone the repository or download the index.html file to your computer:
+
+git clone https://github.com/Jolin-ux/study-tool.git
+
+
+Open the project folder in your terminal or code editor (such as VS Code).
+
+Double-click index.html or open it directly in any modern web browser to run the app instantly without any build steps, package managers, or server setups.
