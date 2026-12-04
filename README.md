@@ -6,6 +6,7 @@ Turn your upcoming exam date and study notes into an interactive daily study pla
 Live Demo
 
 Try the App Here
+https://jolin-ux.github.io/study-tool/
 
 Problem & Solution
 
